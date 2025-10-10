@@ -11,6 +11,8 @@
 
 body{
   font-family: "poppins", sans-serif;
+  background-color: #f9fafb;
+  color: #222;
 }
 
 html{
@@ -191,6 +193,8 @@ section{
 .title{
   font-size: 3rem;
   text-align: center;
+  color: #222;
+  font-weight: 700;
 }
 
 #socials-container{
@@ -223,6 +227,12 @@ section{
   border-radius: 2rem;
 }
 
+.btn-color-1 {
+  background-color: #ffbb00;
+  color: #000;
+  border: none;
+}
+
 .btn-color-1, .btn-color-2{
   border: rgb(53, 53, 53) 0.1rem solid;
 }
@@ -232,15 +242,21 @@ section{
 }
 .btn-color-1, .btn-color-2:hover{
   background: rgb(53, 53, 53);
-  color: white;
+  color: #ffbb00;
 }
 
 .btn-color-1:hover{
   background: rgb(0, 0, 0);
+  .btn-color-1:hover {
+  background-color: #222;
+  color: #ffbb00;
+}
 }
 
 .btn-color-2{
   border: rgb(255, 255, 255) 0.1rem solid;
+  color: #222;
+  border: 2px solid #ffbb00;
 }
 
 /* ABOUT SECTION */
@@ -299,14 +315,14 @@ section{
 
 }
 
-experience-sub-title{
+.experience-sub-title{
   color: rgb(85, 85, 85);
   font-weight: 600;
   font-size: 1.75rem;
   margin-bottom: 2rem;
 }
 
-exprience-details-container{
+.experience-details-container{
   display: flex;
   justify-content: space-between;
   flex-direction: column;
@@ -319,6 +335,7 @@ exprience-details-container{
   flex-direction: row;
   grid-area: 2.5rem;
   justify-content: space-around;
+  gap: 20px;
 }
 
 article{
@@ -328,7 +345,12 @@ article{
   gap: 0.5rem;
 }
 
-article, icon{
+.icon:hover {
+  transform: scale(1.1);
+  transition: transform 0.2s ease;
+}
+
+article, .icon{
   cursor: default;
   
 }
@@ -348,6 +370,8 @@ article, icon{
   border-radius: 2rem;
   width: 90%;
   height: 90%;
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
 }
 
 .project-title{
@@ -371,13 +395,18 @@ article, icon{
 
 .contact-info-upper-container{
   display: flex;
+  flex-direction: column;
   justify-content: center;
   border-radius: 2rem;
   border: rgb(53, 53, 53) 0.1rem solid;
   border-color: rgb(163, 163, 163);
   background: rgb(250 ,250 ,250);
-  margin: 2rem auto;
+  margin: 2rem auto 2rem 30px;
   padding: 0.5rem;
+}
+
+.contact-info-below-container{
+  display: flex;
 }
 
 .contact-info-container{
@@ -394,10 +423,10 @@ article, icon{
 
 .contact-icon{
   cursor: default;
-  height: 3rem;
+  height: 2rem;
 }
 
-email-icon{
+.email-icon{
   height: 2.5rem;
 }
 
@@ -410,4 +439,23 @@ footer{
 
 footer p{
   text-align: center;
+}
+
+
+.contact-form{
+  width: 600px;
+  border-color: #ffbb00;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding: 10px;
+  border-radius: 5px;
+
+  border: 1px solid #ffbb00;
 }
